@@ -1,1 +1,5 @@
+<<<<<<< HEAD
 Línea editada desde main
+=======
+Línea editada desde feature-login
+>>>>>>> feature-login
